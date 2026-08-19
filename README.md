@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá meus queridos 😃
 
-<!--
-**Fefe148/Fefe148** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Felipe Ferreira Bueno, tenho 17 anos, atualmente sou estudante de **Engenharia de Software** na Cruzeiro do Sul, e possuo formação Técnica em Desenvolvimento de Sistemas no SENAI
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Comecei a me interessar em programação durante a pandemia, com 11 anos, onde fiz um breve curso de programação de jogos da **Alura**. Usamos uma linguagem simples, Scratch, porém aquilo despertou meu interesse na área, que desde então, busco me aprofundar.
+
+## Tecnologias
+
+### Desenvolvimento
+
+ - Python
+ - HTML
+ - CSS
+ - Git/GitHub
+
+### Dados e Ferramentas
+
+- Excel Avançado
+- SQL
+
