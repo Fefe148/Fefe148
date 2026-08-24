@@ -20,3 +20,14 @@ Comecei a me interessar em programação durante a pandemia, com 11 anos, onde f
 - Excel Avançado
 - SQL
 
+## O que estou atualmente estudando
+
+- Excel avançado (etapas finais)
+- Faculdade de Engenharia de Software
+
+## Meus principais objetivos
+
+ - Aprofundar meus conhecimentos em programação;
+ - Ingressar na área em um primeiro emprego;
+ - Fazer mais projetos
+
